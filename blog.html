@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSP ice-cream</title>
+    <style>
+        i{
+    font-size: 14px;
+    letter-spacing: .3px;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration:none;
+    
+    justify-content:right;
+    
+    text-align: right;
+
+    
+}
+i a{
+    text-decoration: none;
+    text-align: right;
+}
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f8f9fa;
+            overflow-y: auto;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px; 
+            justify-content: center;
+        }
+        
+        .container {
+            position: relative;
+            width: 300px;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+        .image {
+            width: 100%;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+        .caption {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            word-wrap: break-word;
+            box-sizing: border-box; 
+            font-size: 18px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+          
+        }
+        .container:hover .image {
+            transform: scale(1.1);
+        }
+        .container:hover .caption {
+            background-color: rgba(0, 0, 0, 0.8);
+            color: #ffeb3b;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: rgb(214, 154, 164);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    
+    font-family: Assistant, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+body{
+    background: #f9c8db;
+}
+header{
+    display: flex;
+    background-color: #bf6286;
+    height: 80px;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom:1px solid #aea7a7 ;
+}
+
+
+.nav_bar{
+    display: flex;
+    min-width: 500px;
+    justify-content: space-evenly;
+    margin: 20%;
+
+
+}
+.nav_bar a{
+    font-size: 14px;
+    letter-spacing: .3px;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    justify-content: space-between;
+    padding: 25px 0 ;
+    border-bottom:5px solid  #ffffff;
+    
+
+}
+.nav_bar a:hover{
+    border-bottom:4px solid  #fa4573;
+
+}
+
+.home_img{
+    height: 50px;
+    width: 50px;
+    margin: 40px;
+}
+h3{
+    color: white;
+}
+footer {
+    background-color: #bf6286;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    
+    width: 100%;
+    bottom: 0;
+}
+body {
+          
+          font-family: Assistant, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+          background-color: #fcb2ce;
+              }
+              
+              .navbar {
+                overflow: hidden;
+                background-color: #bf6286;
+              }
+        
+        .navbar a {
+          float: left;
+          font-size: 16px;
+          color: white;
+          text-align: center;
+          padding: 14px 16px;
+          text-decoration: none;
+        }
+        
+        .dropdown {
+          float: left;
+          overflow: hidden;
+          text-align: center;
+          margin: 13px;
+
+        }
+        
+        .dropdown .dropbtn {
+          font-size: 16px;  
+          border: none;
+          outline: none;
+          color: white;
+          padding: 14px 16px;
+          background-color: inherit;
+          background-color: #bf6286;
+          font-family: inherit;
+          margin: 0;
+        }
+        
+        .navbar a:hover, .dropdown:hover .dropbtn {
+            background-color: #bf6286;
+        }
+        
+        .dropdown-content {
+          display: none;
+          position: absolute;
+          background-color: #bf6286;
+          min-width: 160px;
+          box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+          z-index: 1;
+        }
+        
+        
+        .dropdown-content a {
+          float: none;
+          color: black;
+          padding: 13px 16px;
+          text-decoration: none;
+          display: block;
+          text-align: left;
+        }
+        
+        .dropdown-content a:hover {
+          background-color: #ddd;
+        }
+        
+        .dropdown:hover .dropdown-content {
+          display: block;
+        }
+        .dropdown a{
+          text-align: center;
+        }
+        table{
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+.img_fond{
+    height: 400px;
+    width: 400px;
+    color: #fa4573;
+}
+        </style>
+</head>
+<body>
+    <header>
+        <img class="home_img" src="ice cream 1.jpeg" alt="photo1">
+        <h3>SSP_</h3>
+        <h3>_Ice-</h3><h3>Cream_</h3><H3>_Shop</H3>
+        <img  class="home_img" src="ice cream 2.webp" alt="photo2">
+        <nav class="nav_bar">
+            <a href="main.html">Home</a>
+            <a href="our story.html">Our Story</a>
+            <div class="navbar">
+                <div class="dropdown">
+                    <a href="#">Flavours</a>
+                  <div class="dropdown-content">
+                    <a href="#">Flavours</a>
+                    <a href="mango.html">Mango</a>
+                    <a href="vanilla.html">Vanilla</a>
+                    <a href="chocolate.html">chocolate</a>
+                    <a href="chocolate chip cookies dough.html">Chocolate chip cookies dough </a>
+                    <a href="strawberry.html">Strawberry</a>
+                    <a href="mint chocolate chip.html">Mint Chocolate chip</a>
+                    <a href="cookies and cream.html">Cookies and Cream</a>
+                    <a href="butterscotch.html">Butterscotch</a>
+                    
+                  </div>
+                </div> 
+              </div>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact Us</a>
+            
+        </nav>
+        </header>
+    <div class="grid">
+        
+        <div class="container"><br><br>
+            <img src="blog1.jpg" alt="Ice Cream 1" class="image">
+            <div class="caption">"Experience the warmth of traditional gajar halwa in a cool,
+                creamy scoop.A unique twist on a classic Indian dessert,now in ice cream form!"</div>
+        </div>
+        <div class="container"><br><br>
+            <img src="blog4.jpg" alt="Ice Cream 2" class="image">
+            <div class="caption">"Indulge in the rich,vevety teste of chocolate ice cream.
+                A sweet treat that's sure to satisfy your Cravings!"
+            </div>
+        </div>
+        <div class="container"><br><br>
+            <img src="blog2.jpg" alt="Ice Cream 3" class="image">
+            <div class="caption">"Sweeten up your day with a scoop of juicy strawberry ice cream.
+                A refreshing treat that's as sweet as summer!"
+            </div>
+        </div>
+        <div class="container"><br><br>
+            <img src="blog5.jpg" alt="Ice Cream 4" class="image">
+            <div class="caption">"Summer just got sweeter with a scoop of creamy mango ice cream.
+                Teste the tropical bliss,one CONE at a time!"</div>
+        </div>
+        <div class="container">
+            <img src="blog6.jpg"  alt="Ice Cream 5" class="image">
+            <div class="caption">"Break into the creamy crunch of kit kat ice cream,a match made in heaven!
+                Wafer-thin perfection meets rich,velvety ice cream"</div>
+        </div>
+        <div class="container">
+            <img src="blog3.jpg" alt="Ice Cream 6" class="image">
+            <div class="caption">Deck the halls with scoops of cheer,our Christmas ice cream is here!
+                Make this holiday season a sweet one with our festive flavors" 
+            </div>
+        </div>
+        <div class="container">
+            <img src="blog9.jpg" alt="Ice Cream 7" class="image">
+            <div class="caption">"Twist,lick,and indulge in the creamy crunch of Oreo ice cream.
+                A match made in heaven:America's Favorite cookie meets creamy ice cream"</div>
+        </div>
+        <div class="container">
+            <img src="blog7.jpg" alt="Ice Cream 8" class="image">
+            <div class="caption">"Go nuts for our creamy badam ice cream,infused with the richness of almonds.
+                A royal treat that's as rich as it is refreshing!"</div>
+        </div>
+        
+        </div>
+        <br><br>
+    </div>
+    <footer><br><br>
+        <div style="display: flex; gap: 15px;">
+            &nbsp;&nbsp;<img src="instagram png.jpg" alt="Instagram" style="width: 30px; height: 30px; border-radius: 50%;" > &nbsp;&nbsp;
+            <img src="facebook png.webp" alt="Facebook" style="width: 30px; height: 30px;"> &nbsp;&nbsp;
+            <img src="telegram png.webp" alt="Telegram" style="width: 30px; height: 30px;"> &nbsp;&nbsp;
+            <img src="twitter-icon-free-png.webp" alt="Telegram" style="width: 30px; height: 30px;"> &nbsp;&nbsp;
+        </div>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+           <i><a style="color: white;" href="main.html">Home</a></i>&nbsp;&nbsp;&nbsp;
+        <i><a style="color: white;" href="our story.html">Our Story</a></i>&nbsp;&nbsp;&nbsp;
+        <i><a style="color: white;" href="blog.html">Blog</a></i>&nbsp;&nbsp;&nbsp;
+        <i><a style="color: white;" href="contact.html">Contact</a></i><br>&nbsp;&nbsp;&nbsp;<br>
+        <p><b>phone:</b>917*****85</p><br><br>
+        <p><b>Email : </b>SSPicecreamshop2025@gmail.com</p><br><br>
+        <p>&copy; 2025 Sweet Treats Ice Cream Shop | All Rights Reserved</p><br><br>
+    </footer>
+</body>
+</html>
+
+
